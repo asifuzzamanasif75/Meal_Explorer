@@ -1,9 +1,9 @@
 # Meal Explorer - TheMealDB API Project
+Discover delicious recipes from different cultures and cuisines. Find your favourite meals with just a simple search. Cook, enjoy and bring happiness to every dining table!
 
 ## Project overview
 
-Meal Explorer is a responsive recipe search webpage made with HTML, CSS, JavaScript and Bootstrap 5.
-
+Meal Explorer is a responsive recipe discovery and search website built using HTML5, CSS3, JavaScript and Bootstrap 5. It integrates with TheMealDB API to help users search for their favourite meals, explore recipes from different cuisines and view detailed cooking instructions.
 ## Features
 
 1. Search for a particular meal using TheMealDB API.
